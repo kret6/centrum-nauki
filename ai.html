@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer"><title>Pracownia AI</title>
+<style>body{margin:0;background:#e7e4dc;color:#3e2f1c;font-family:'Segoe UI',Arial,sans-serif;font-size:22px}
+.k{max-width:560px;margin:40px auto;background:#fff;border-radius:16px;padding:28px}a{color:#3e2f1c}</style></head>
+<body><div class="k" id="k">🤖 Otwieram Pracownię AI…</div>
+<script>
+var k = ""; try { k = localStorage.getItem("klucz_klasowki") || ""; } catch(e) {}
+if (k) location.replace("https://julia-hub-161045418771.europe-west1.run.app/ai?k=" + encodeURIComponent(k));
+else document.getElementById("k").innerHTML = "🔒 Pracownia AI otwiera się tylko na urządzeniu, na którym raz otwarto link z kluczem od taty.<br><br><a href='./'>← wróć</a>";
+</script></body></html>
